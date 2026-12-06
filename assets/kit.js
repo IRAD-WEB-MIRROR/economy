@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
-   "kh2": "Küyüüchü mayga satuu salygy on ayda 9% östü: 468 million som",
-   "kh3": "Investitsiyalardy Yntalandyruu Kyzmaty: 88 kelishim, 2,4 milliard dollar"
+   "kh1": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
+   "kh2": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
+   "kh3": "Küyüüchü mayga satuu salygy on ayda 9% östü: 468 million som"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны",
-   "kh2": "Налог с продаж на топливо на АЗС за десять месяцев вырос на 9% и составил 468 млн сомов",
-   "kh3": "Служба содействия инвестициям: 88 соглашений на 2,4 млрд долларов США с 2023 года"
+   "kh1": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек",
+   "kh2": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны",
+   "kh3": "Налог с продаж на топливо на АЗС за десять месяцев вырос на 9% и составил 468 млн сомов"
   }
  }
 });
