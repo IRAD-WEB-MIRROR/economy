@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "IAEZ ekonomikasy on ayda 9,1 payyzga östü",
-   "kh2": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
-   "kh3": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch"
+   "kh1": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü",
+   "kh2": "IAEZ ekonomikasy on ayda 9,1 payyzga östü",
+   "kh3": "IAEZde turgundardyn sany 2 742 000 dep baalandy"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "Экономика ОЭЗИ за десять месяцев 2026 года выросла на 9,1%",
-   "kh2": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек",
-   "kh3": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
+   "kh1": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство",
+   "kh2": "Экономика ОЭЗИ за десять месяцев 2026 года выросла на 9,1%",
+   "kh3": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек"
   }
  }
 });
