@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "Ekonomika ministrligi Talas palatasynyn 2027-jylky Bishkek forumuna delegatsiya jönündögü suroosun karap jatat",
-   "kh2": "2027-jylky büdjetinde jaña salyktar jok; ministrlik salykty uchuroonu jeñildetüügö köñül burat",
-   "kh3": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü"
+   "kh1": "Ekonomika Ministrliginin komandasy onunchu futsal turnirinde jengdi",
+   "kh2": "Ekonomika ministrligi Talas palatasynyn 2027-jylky Bishkek forumuna delegatsiya jönündögü suroosun karap jatat",
+   "kh3": "2027-jylky büdjetinde jaña salyktar jok; ministrlik salykty uchuroonu jeñildetüügö köñül burat"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году",
-   "kh2": "Бюджет-2027 не содержит новых налогов; министерство сосредоточится на упрощении налогового администрирования",
-   "kh3": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство"
+   "kh1": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих",
+   "kh2": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году",
+   "kh3": "Бюджет-2027 не содержит новых налогов; министерство сосредоточится на упрощении налогового администрирования"
   }
  }
 });
