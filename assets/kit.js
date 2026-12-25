@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "Ekonomika Ministrliginin komandasy onunchu futsal turnirinde jengdi",
-   "kh2": "Ekonomika ministrligi Talas palatasynyn 2027-jylky Bishkek forumuna delegatsiya jönündögü suroosun karap jatat",
-   "kh3": "2027-jylky büdjetinde jaña salyktar jok; ministrlik salykty uchuroonu jeñildetüügö köñül burat"
+   "kh1": "Inflyatsiyaga karshy mamlekettik programma 1-yanvardan bashtalat",
+   "kh2": "Ekonomika Ministrliginin komandasy onunchu futsal turnirinde jengdi",
+   "kh3": "Ekonomika ministrligi Talas palatasynyn 2027-jylky Bishkek forumuna delegatsiya jönündögü suroosun karap jatat"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих",
-   "kh2": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году",
-   "kh3": "Бюджет-2027 не содержит новых налогов; министерство сосредоточится на упрощении налогового администрирования"
+   "kh1": "Государственная программа по сдерживанию инфляции начнёт работу 1 января",
+   "kh2": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих",
+   "kh3": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году"
   }
  }
 });
