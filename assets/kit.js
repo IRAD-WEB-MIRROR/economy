@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "Ekonomika ministrligi eksportchulardyn jooptorun kütüp jatat",
-   "kh2": "Inflyatsiyaga karshy mamlekettik programma 1-yanvardan bashtalat",
-   "kh3": "Ekonomika Ministrliginin komandasy onunchu futsal turnirinde jengdi"
+   "kh1": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som",
+   "kh2": "Ekonomika ministrligi eksportchulardyn jooptorun kütüp jatat",
+   "kh3": "Inflyatsiyaga karshy mamlekettik programma 1-yanvardan bashtalat"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "Министерство экономики ждёт ответов экспортёров по правилам Евразийского союза",
-   "kh2": "Государственная программа по сдерживанию инфляции начнёт работу 1 января",
-   "kh3": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих"
+   "kh1": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр",
+   "kh2": "Министерство экономики ждёт ответов экспортёров по правилам Евразийского союза",
+   "kh3": "Государственная программа по сдерживанию инфляции начнёт работу 1 января"
   }
  }
 });
