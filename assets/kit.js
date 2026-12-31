@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som",
-   "kh2": "Ekonomika ministrligi eksportchulardyn jooptorun kütüp jatat",
-   "kh3": "Inflyatsiyaga karshy mamlekettik programma 1-yanvardan bashtalat"
+   "kh1": "Investitsiyalardy tartuu kyzmaty 2026-jyly cheteldik investorlorgo 31 koldoo katyn berdi",
+   "kh2": "Investitsiya reestrinde 88 makuldashuu: 31i ish bashtady",
+   "kh3": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр",
-   "kh2": "Министерство экономики ждёт ответов экспортёров по правилам Евразийского союза",
-   "kh3": "Государственная программа по сдерживанию инфляции начнёт работу 1 января"
+   "kh1": "Управление по привлечению инвестиций выдало иностранным инвесторам 31 письмо поддержки в 2026 году",
+   "kh2": "Инвестиционный реестр завершает 2026 год: 88 соглашений, на 31 уже ведутся работы",
+   "kh3": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр"
   }
  }
 });
